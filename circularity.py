@@ -1,10 +1,10 @@
 """
-circularity.py — simplified material circularity indicator (MCI).
+circularity.py — simplified material circularity score.
 
-Inspired by the Ellen MacArthur Foundation MCI: tracks how much
-of a product's mass comes from non-virgin feedstock and how much
-is recovered at end-of-life, adjusted for useful life vs the
-industry average. Score is 0–1; 1 = fully circular.
+Tracks how much of a product's mass comes from non-virgin
+feedstock and how much is recovered at end-of-life, adjusted
+for useful life vs the industry average. Score is 0–1; 1 = fully
+circular.
 
 Simplified for screening — the full MCI adds utility-factor and
 unrecoverable-waste nuance that real reporting needs.

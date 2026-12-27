@@ -9,7 +9,7 @@ Small dependency-free utilities for sustainable product engineering, from
 | [`materials.ts`](materials.ts) | Embodied-carbon factors (cradle-to-gate, ICE-style ballpark) — compare materials, score a swap |
 | [`lca.py`](lca.py) | Screening-level lifecycle roll-up across the five stages, with freight legs and hotspot flag |
 | [`bom.py`](bom.py) | BOM CSV → embodied-carbon roll-up, with overrideable factor table |
-| [`circularity.py`](circularity.py) | Simplified material circularity indicator (EMF MCI-inspired), 0–1 score + grade |
+| [`circularity.py`](circularity.py) | Simplified material circularity score, 0–1 + grade |
 | [`packaging.mjs`](packaging.mjs) | Fill ratio, void volume, material intensity, courier dimensional weight |
 | [`payback.ts`](payback.ts) | Environmental payback — periods until a greener option breaks even (CO2e or kWh, no currency) |
 | [`snap_fit.scad`](snap_fit.scad) | Parametric cantilever snap-fit joint — design-for-disassembly, tuned for FDM rPETG |
